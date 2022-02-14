@@ -12,8 +12,8 @@ Once logged in users can delete songs they have added. (destroy)
 
 Once logged in users can add a new playlist. (create)
 
-Once logged in users can view items on their. list (read)
+Once logged in users can view items on the playlist (read)
 
-Once logged in users can edit their playlist. (update)
+Once logged in users can edit the playlist color theme/name + add songs. (update)
 
 Once logged in users can delete the playlist. (destroy)
