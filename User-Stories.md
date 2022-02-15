@@ -12,11 +12,10 @@ U: Edit the current username of the user.
 D: Delete my account.
 
 **Acceptance Criteria**
-- [ ] A link/button appears in the navigation for Sign Up (only when not already logged in)
+- [ ] A Sign up Button appears in the for Sign Up (only when not already logged in)
 - [ ] When clicking the link/button the user is redirected to a sign up form.
 - [ ] After filling out the form and clicking a Submit button an account is created. 
-- [ ] A message is displayed to the user indicating that the account has been created. (optional)
-- [ ] The user is redirected to an appropriate page (determined by the developer)
+- [ ] The user is redirected to an appropriate page
 - [ ] The user has some indication that the user is now logged in. 
 
 ## MoodList
@@ -31,7 +30,10 @@ U: Edit the mood lists name (bonus color theme).
 
 D: Delete the created mood list.
 
-
+**Acceptance Criteria**
+- [ ] A Button appears to create a new mood list list(only when already logged in)
+- [ ] When user is logged in their lists are rendered
+- [ ] When a new list is created it shows the buttons to edit and delete
 
 ## Songs
 
@@ -44,3 +46,7 @@ R: View the current song details and play the song.
 U: Edit the rating of the song.
 
 D: Delete an existing song.
+
+- [ ] A Button appears to create a new song list(only when already logged in)
+- [ ] When user is logged in their songs are rendered after clicking a specific list
+- [ ] When a song is created it shows the buttons to edit, delete and play.
