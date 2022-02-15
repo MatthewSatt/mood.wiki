@@ -11,7 +11,7 @@ Mood, a Soundcloud clone, is a platform for users to store and organize music.
   * get/view Mood list
   * add a new MoodList
   * delete a Mood list
-  * update the Mood lists name with an alias name
+  * update the Mood list name with a new name/mood
 
 ##  3. Account Profile
   * get/view profile page
