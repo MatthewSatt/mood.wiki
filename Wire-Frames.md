@@ -1,4 +1,7 @@
-## Landing Page
+## Landing Page ("/")
 
-[IMG-0368.jpg.zip](https://github.com/MatthewSatt/mood/files/8065017/IMG-0368.jpg.zip)
+
+
+![IMG-0368](https://user-images.githubusercontent.com/85750283/153974733-c71b08fb-0a6f-4a10-8ecc-5cdf81147ca9.jpg)
+
 
