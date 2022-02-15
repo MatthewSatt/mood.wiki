@@ -12,7 +12,8 @@ U: Edit the current username of the user.
 D: Delete my account.
 
 **Acceptance Criteria**
-- [ ] A Sign up Button appears in the for Sign Up (only when not already logged in)
+- [ ] A Sign up Button appears (only when not already logged in)
+- [ ] A Login Button appears (only when not already logged in)
 - [ ] When clicking the link/button the user is redirected to a sign up form.
 - [ ] After filling out the form and clicking a Submit button an account is created. 
 - [ ] The user is redirected to an appropriate page
