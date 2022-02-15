@@ -1,19 +1,26 @@
-1. Songs
+# MVP - FEATURE LIST
+Mood, a Soundcloud clone, is a platform for users to store and organize music.
 
-Once logged in users can add/upload new songs. (create)
+##  1. Songs - Full CRUD
+  * get/play Song
+  * create Song
+  * update song rating and mood
+  * delete Song
 
-Once logged in users can view songs uploaded to the site. (read)
+## 2. MoodList(playlist) - Full CRUD
+  * get/view Mood list
+  * add a new MoodList
+  * delete a Mood list
+  * update the Mood lists name with an alias name
 
-Once logged in users can edit the songs they have uploaded (rating and mood). (update)
+##  3. Account Profile
+  * get/view profile page
 
-Once logged in users can delete songs they have added. (destroy)
 
-2. MoodList (playlist)
 
-Once logged in users can add a new playlist. (create)
+##Bonus
+## 4. Search Songs
+  * get specific stock details by searching by company name or ticker
 
-Once logged in users can view items on the playlist (read)
 
-Once logged in users can edit the playlist color theme/name + add songs. (update)
 
-Once logged in users can delete the playlist. (destroy)
