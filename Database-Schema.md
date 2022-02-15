@@ -38,6 +38,6 @@
 | artist         |  varchar  |         Not null |
 | rating         |  integer  |         Not null |
 | userId         |  integer  |     FK, Not null |
-| moodListId     |  integer  |     Fk, Not null |
+| moodListId     |  integer  |     FK, Not null |
 
 
