@@ -3,25 +3,25 @@
 ---
 As a logged-in User, I want to be able to...
 
-C: ...create a new account.
+C: Create a new account.
 
-R: ...view the users profile and allow access to watchlist and song functionality.
+R: View the users profile and allow access to watchlist and song functionality.
 
-U: ...edit the current username of the user.
+U: Edit the current username of the user.
 
-D: ...delete my account.
+D: Delete my account.
 
 ## MoodList
 
 As a logged-in User, I want to be able to...
 
-C: ...create a new mood list category that will act as a container to hold songs of that type.
+C: Create a new mood list category that will act as a container to hold songs of that type.
 
-R: ...view all of the users existing mood lists.
+R: View all of the users existing mood lists.
 
-U: ...edit the mood lists name (bonus color theme).
+U: Edit the mood lists name (bonus color theme).
 
-D: ...delete the created mood list.
+D: Delete the created mood list.
 
 
 
@@ -29,10 +29,10 @@ D: ...delete the created mood list.
 
 As a logged-in User, I want to be able to...
 
-C: ...create a new song.
+C: Create a new song.
 
-R: ... view the current song details and play the song.
+R: View the current song details and play the song.
 
-U: ...edit the rating of the song.
+U: Edit the rating of the song.
 
-D: ...delete an existing song.
+D: Delete an existing song.
