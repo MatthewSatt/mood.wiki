@@ -29,7 +29,7 @@ D: ...delete the created mood list.
 
 As a logged-in User, I want to be able to...
 
-C: ...create a new song that.
+C: ...create a new song.
 
 R: ... view the current song details and play the song.
 
