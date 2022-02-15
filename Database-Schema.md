@@ -23,7 +23,7 @@
 | id             |  integer  |     PK, Not null |
 | name           |  varchar  |         Not null |
 | colorTheme     |  varchar  |         Not null |
-| userId.        |  int fk   |         Not null |
+| userId         |  int      |     FK, Not null |
 
 
 
