@@ -20,7 +20,6 @@ Mood, a Soundcloud clone, is a platform for users to store and organize music.
 
 ##Bonus
 ## 4. Search Songs
-  * get specific stock details by searching by company name or ticker
 
 
 
